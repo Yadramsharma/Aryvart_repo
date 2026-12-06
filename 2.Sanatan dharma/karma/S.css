@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #ffffff;
+}
+
+.navbar {
+  background-color: #204d40; /* dark green from image 1 */
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  display: block;
+}
+
+.nav-links a:hover {
+  background-color: #2e6b58; /* slightly lighter green for hover */
+  border-radius: 4px;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  background-color: #204d40; /* same green */
+  top: 40px;
+  left: 0;
+  min-width: 180px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 999;
+  border-radius: 4px;
+}
+
+.submenu li {
+  width: 100%;
+}
+
+.dropdown:hover > .submenu {
+  display: block;
+}
+
+/* Nested submenu (e.g., Avatars) */
+.submenu .dropdown:hover .submenu {
+  left: 100%;
+  top: 0;
+}
+
+.nav-links,
+.nav-links ul,
+.nav-links li,
+.submenu,
+.submenu li {
+  list-style: none;  /* ✅ Removes all bullet points */
+}
+
+/* === Karma & Rebirth Section === */
+.sdh-section {
+  background-color: #fdfdfd; /* Keep white for content contrast */
+  padding: 40px 60px;
+  font-family: 'Merriweather', serif;
+  color: #111;  /* dark text for readability */
+}
+
+.sdh-section h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  border-left: 8px solid #1b3e38; /* deep green accent */
+  padding-left: 15px;
+}
+
+.sdh-section .content-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.sdh-section .p2 {
+  flex: 1 1 60%;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.sdh-section .img-box {
+  flex: 1 1 35%;
+  text-align: center;
+}
+
+.sdh-section .img-box img.img1 {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Highlighted words */
+.sdh-section .highlight {
+  color: #00594f;           /* deep green */
+  font-weight: 600;
+  font-style: italic;
+}
+
+/* Aryavart responsive compatibility layer */
+img, video { max-width: 100%; height: auto; }
+iframe { max-width: 100%; }
+pre, code { max-width: 100%; overflow-x: auto; }
+@media (max-width: 900px) {
+  nav, .navbar { flex-wrap: wrap; height: auto !important; min-height: 60px; gap: 8px; }
+  nav ul, .nav-links { flex-wrap: wrap; justify-content: center; }
+  nav ul li, .nav-links li { margin-left: 8px; margin-right: 8px; }
+  .chapter, .content-section, .footer-title, .social-icons { width: calc(100% - 30px); box-sizing: border-box; }
+}
+@media (max-width: 600px) {
+  nav { padding: 10px 12px !important; }
+  nav ul, .nav-links { flex-direction: column; align-items: stretch; width: 100%; }
+  nav ul li, .nav-links li { margin: 2px 0; }
+  nav ul li ul.submenu, .dropdown .submenu { position: static !important; width: 100%; box-sizing: border-box; }
+  .chapter, .content-section, .footer-title, .social-icons { margin: 15px auto; padding: 18px; }
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+  h1 { font-size: 1.8rem; } h2 { font-size: 1.5rem; } h3 { font-size: 1.25rem; }
+}

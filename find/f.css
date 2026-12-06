@@ -1,0 +1,133 @@
+/* ---------- Global Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  background-color: #fffdf6;
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+/* ---------- Header & Footer ---------- */
+header, footer {
+  background: linear-gradient(to right, #662d91, #ff9933);
+  color: #fff;
+  text-align: center;
+  padding: 1.5em 1em;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 2em;
+  margin-bottom: 0.3em;
+}
+
+footer {
+  font-size: 0.9em;
+  margin-top: 3em;
+}
+
+/* ---------- Section Layouts ---------- */
+section {
+  max-width: 900px;
+  margin: 2.5em auto;
+  padding: 2em;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+  font-size: 1.6em;
+  margin-bottom: 0.6em;
+  border-left: 6px solid #ff6600;
+  padding-left: 10px;
+  color: #4a148c;
+}
+
+/* ---------- Profile Picture ---------- */
+.profile-pic {
+  display: block;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 1.2em;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  border: 3px solid #ff9933;
+}
+
+/* ---------- Text Blocks ---------- */
+.profile-section p,
+.message-section p {
+  margin: 0.5em 0;
+  font-size: 1em;
+}
+
+/* ---------- Links List ---------- */
+.links-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.links-section li {
+  margin: 0.75em 0;
+}
+
+.links-section a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #004d99;
+  background-color: #e6f0ff;
+  padding: 0.6em 1em;
+  border-radius: 8px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.links-section a:hover {
+  background-color: #ffecdb;
+  color: #d84315;
+  transform: translateX(5px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  section {
+    margin: 1.5em 1em;
+    padding: 1.5em;
+  }
+
+  .profile-pic {
+    width: 100px;
+    height: 100px;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+}
+
+/* Aryavart responsive compatibility layer */
+img, video { max-width: 100%; height: auto; }
+iframe { max-width: 100%; }
+pre, code { max-width: 100%; overflow-x: auto; }
+@media (max-width: 900px) {
+  nav, .navbar { flex-wrap: wrap; height: auto !important; min-height: 60px; gap: 8px; }
+  nav ul, .nav-links { flex-wrap: wrap; justify-content: center; }
+  nav ul li, .nav-links li { margin-left: 8px; margin-right: 8px; }
+  .chapter, .content-section, .footer-title, .social-icons { width: calc(100% - 30px); box-sizing: border-box; }
+}
+@media (max-width: 600px) {
+  nav { padding: 10px 12px !important; }
+  nav ul, .nav-links { flex-direction: column; align-items: stretch; width: 100%; }
+  nav ul li, .nav-links li { margin: 2px 0; }
+  nav ul li ul.submenu, .dropdown .submenu { position: static !important; width: 100%; box-sizing: border-box; }
+  .chapter, .content-section, .footer-title, .social-icons { margin: 15px auto; padding: 18px; }
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+  h1 { font-size: 1.8rem; } h2 { font-size: 1.5rem; } h3 { font-size: 1.25rem; }
+}

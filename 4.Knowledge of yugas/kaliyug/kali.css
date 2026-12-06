@@ -1,0 +1,283 @@
+body {
+  margin: 0;
+  font-family: 'Merriweather Sans', sans-serif;
+  background-color: #f9f9f9;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+.sanskrit {
+  font-family: 'Noto Sans Devanagari', serif;
+  font-size: 1.1rem;
+  color: #6d2600;
+  display: inline-block;
+  margin: 0.2rem 0;
+}
+
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding-left: 1rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  margin-right: 1rem;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  display: block;
+}
+
+.nav-links a:hover,
+.submenu a:hover {
+  background-color: #34495e;
+  border-radius: 5px;
+}
+
+.dropdown:hover .submenu {
+  display: block;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #2c3e50;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+.submenu li {
+  width: 200px;
+}
+
+main.content {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+h1, h2, h3 {
+  color: #1a1a1a;
+}
+
+h1 {
+  font-size: 2.2rem;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-top: 1.5rem;
+  color: #3a3a3a;
+}
+
+ul, ol {
+  padding-left: 2rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  background-color: #f1f1f1;
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 0.6rem;
+  text-align: left;
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding: 1rem;
+  background-color: #eef6ff;
+  border-left: 4px solid #3498db;
+  font-style: italic;
+  color: #333;
+}
+
+.chapter {
+  margin-top: 1rem;
+}
+
+.chapter p {
+  margin-bottom: 1rem;
+}
+
+@media screen and (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 0;
+  }
+  .submenu {
+    position: static;
+    box-shadow: none;
+  }
+  .submenu li {
+    width: 100%;
+  }
+}
+
+
+.saint-entry {
+  background-color: #fffaf0;
+  border-left: 6px solid #d2691e;
+  border-radius: 10px;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  padding: 25px 30px;
+}
+
+.saint-entry h3 {
+  color: #6a1b1a;
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.saint-entry p {
+  margin: 0 0 12px;
+  text-align: justify;
+  font-size: 1.02rem;
+}
+
+.legacy {
+  font-style: italic;
+  color: #2e5c2e;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  section.main {
+    padding: 20px 15px;
+  }
+
+  .saint-entry {
+    padding: 20px;
+  }
+
+  h2.section-title {
+    font-size: 1.6rem;
+  }
+
+  .saint-entry h3 {
+    font-size: 1.3rem;
+  }
+}
+/* Main navbar structure */
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  position: relative;
+}
+
+.navbar a {
+  display: block;
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* First-level dropdown */
+.navbar .dropdown .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #2c3e50;
+  min-width: 200px;
+  z-index: 1000;
+}
+
+/* Show submenu on hover */
+.navbar .dropdown:hover > .submenu {
+  display: block;
+}
+
+/* Nested submenu under 'Avatars' */
+.navbar .submenu .dropdown .submenu {
+  top: 0;
+  left: 100%;
+  display: none;
+  position: absolute;
+  background-color: #2c3e50;
+}
+
+/* Show nested submenu on hover */
+.navbar .submenu .dropdown:hover > .submenu {
+  display: block;
+}
+
+/* Optional: hover effect */
+.navbar a:hover {
+  background-color: #1a252f;
+}
+
+/* Fix for arrow spacing */
+.navbar .dropdown > a::after {
+  content: "";
+}
+
+/* Aryavart responsive compatibility layer */
+img, video { max-width: 100%; height: auto; }
+iframe { max-width: 100%; }
+pre, code { max-width: 100%; overflow-x: auto; }
+@media (max-width: 900px) {
+  nav, .navbar { flex-wrap: wrap; height: auto !important; min-height: 60px; gap: 8px; }
+  nav ul, .nav-links { flex-wrap: wrap; justify-content: center; }
+  nav ul li, .nav-links li { margin-left: 8px; margin-right: 8px; }
+  .chapter, .content-section, .footer-title, .social-icons { width: calc(100% - 30px); box-sizing: border-box; }
+}
+@media (max-width: 600px) {
+  nav { padding: 10px 12px !important; }
+  nav ul, .nav-links { flex-direction: column; align-items: stretch; width: 100%; }
+  nav ul li, .nav-links li { margin: 2px 0; }
+  nav ul li ul.submenu, .dropdown .submenu { position: static !important; width: 100%; box-sizing: border-box; }
+  .chapter, .content-section, .footer-title, .social-icons { margin: 15px auto; padding: 18px; }
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+  h1 { font-size: 1.8rem; } h2 { font-size: 1.5rem; } h3 { font-size: 1.25rem; }
+}

@@ -1,0 +1,20 @@
+
+/* Aryavart responsive compatibility layer */
+img, video { max-width: 100%; height: auto; }
+iframe { max-width: 100%; }
+pre, code { max-width: 100%; overflow-x: auto; }
+@media (max-width: 900px) {
+  nav, .navbar { flex-wrap: wrap; height: auto !important; min-height: 60px; gap: 8px; }
+  nav ul, .nav-links { flex-wrap: wrap; justify-content: center; }
+  nav ul li, .nav-links li { margin-left: 8px; margin-right: 8px; }
+  .chapter, .content-section, .footer-title, .social-icons { width: calc(100% - 30px); box-sizing: border-box; }
+}
+@media (max-width: 600px) {
+  nav { padding: 10px 12px !important; }
+  nav ul, .nav-links { flex-direction: column; align-items: stretch; width: 100%; }
+  nav ul li, .nav-links li { margin: 2px 0; }
+  nav ul li ul.submenu, .dropdown .submenu { position: static !important; width: 100%; box-sizing: border-box; }
+  .chapter, .content-section, .footer-title, .social-icons { margin: 15px auto; padding: 18px; }
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+  h1 { font-size: 1.8rem; } h2 { font-size: 1.5rem; } h3 { font-size: 1.25rem; }
+}

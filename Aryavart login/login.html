@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Login | Aryavart</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather&amp;family=Playfair+Display&amp;display=swap">
+<script src="../assets/aryavart.js" defer></script>
+</head>
+<body style="margin:0;background:#f5f0e1">
+<main class="av-page" id="main" style="max-width:460px">
+  <div class="av-card">
+    <h1>Login</h1>
+    <form action="/login" method="post" style="display:grid;gap:14px">
+      <label for="username">Username
+        <input id="username" name="username" type="text" required autocomplete="username" autocapitalize="none" spellcheck="false" style="display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:12px;border:1px solid #d2b48c;border-radius:8px;font:inherit">
+      </label>
+      <label for="password">Password
+        <input id="password" name="password" type="password" required autocomplete="current-password" style="display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:12px;border:1px solid #d2b48c;border-radius:8px;font:inherit">
+      </label>
+      <button type="submit" style="padding:13px;border:0;border-radius:8px;background:#8b0000;color:#fff;font:inherit;font-weight:700;cursor:pointer">Login</button>
+    </form>
+    <p>New here? <a href="signup.html">Create an account</a></p>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,125 @@
+/* General reset and layout */
+body {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffaf0;
+    color: #2c2c2c;
+}
+
+.navbar {
+    background-color: #4a2c2a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: #ffcc70;
+    font-family: 'Baloo 2', cursive;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-links li {
+    position: relative;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #fff8e1;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem;
+    display: block;
+}
+
+/* Show only direct submenu on hover */
+.nav-links > li:hover > .submenu {
+    display: block;
+    list-style: none;
+}
+
+/* Submenu */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #6a3f3f;
+    padding: 0.5rem;
+    z-index: 10;
+    min-width: 200px;
+}
+
+.submenu li a {
+    color: #ffe7c4;
+    padding: 0.5rem;
+    display: block;
+}
+
+/* Nested submenu for Avatars */
+.nested-submenu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: #7a4a4a;
+    padding: 0.5rem;
+    min-width: 220px;
+    z-index: 10;
+}
+
+/* Show nested submenu only on Avatars hover */
+.avatars-dropdown:hover > .nested-submenu {
+    display: block;
+}
+
+/* Main content styling */
+main {
+    padding: 2rem;
+}
+
+h1, h2 {
+    font-family: 'Baloo 2', cursive;
+    color: #7c2d12;
+}
+
+.section {
+    margin-bottom: 2rem;
+}
+
+.deity {
+    margin-bottom: 1.5rem;
+}
+
+.iconography {
+    margin-left: 1rem;
+    font-style: italic;
+}
+
+/* Aryavart responsive compatibility layer */
+img, video { max-width: 100%; height: auto; }
+iframe { max-width: 100%; }
+pre, code { max-width: 100%; overflow-x: auto; }
+@media (max-width: 900px) {
+  nav, .navbar { flex-wrap: wrap; height: auto !important; min-height: 60px; gap: 8px; }
+  nav ul, .nav-links { flex-wrap: wrap; justify-content: center; }
+  nav ul li, .nav-links li { margin-left: 8px; margin-right: 8px; }
+  .chapter, .content-section, .footer-title, .social-icons { width: calc(100% - 30px); box-sizing: border-box; }
+}
+@media (max-width: 600px) {
+  nav { padding: 10px 12px !important; }
+  nav ul, .nav-links { flex-direction: column; align-items: stretch; width: 100%; }
+  nav ul li, .nav-links li { margin: 2px 0; }
+  nav ul li ul.submenu, .dropdown .submenu { position: static !important; width: 100%; box-sizing: border-box; }
+  .chapter, .content-section, .footer-title, .social-icons { margin: 15px auto; padding: 18px; }
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+  h1 { font-size: 1.8rem; } h2 { font-size: 1.5rem; } h3 { font-size: 1.25rem; }
+}
